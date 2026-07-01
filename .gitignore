@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+venv/
+
+# VS Code
+.vscode/
+
+# Power BI
+*.tmp
+*.bak
+
+# Logs
+*.log
+
+# System
+.DS_Store
+Thumbs.db
